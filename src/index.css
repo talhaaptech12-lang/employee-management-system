@@ -1,2 +1,12 @@
 @import "tailwindcss";
 
+*{
+    color:white;
+
+}
+body{
+    background-color: #1c1c1c;
+}
+/* #taskList{
+    display: ;
+} */
