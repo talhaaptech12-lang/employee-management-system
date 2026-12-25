@@ -5,7 +5,7 @@ const TaskList = () => {
     <>
         
         <div id='taskList' className='bg-red-300 flex gap-5 items-center justify-start flex-nowrap p-5 mt-7 h-[50%] rounded-2xl '>
-            <div className='h-full w-[300px] p-5 bg-red-400'>
+            <div className='h-full w-75 p-5 bg-red-400'>
                 <div className='flex justify-between items-center'>
                 <h2 className='bg-red-600 px-3 py-1 rounded'>Hell</h2>
             <h3>20 feb 2026</h3>

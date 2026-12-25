@@ -1,28 +1,16 @@
 import React from 'react'
 import Header from '../Others/Header'
+import CreateTask from '../Others/CreateTask'
+import AllTask from '../Others/AllTask'
 const AdminDashboard = () => {
   return (
-    <div>
+    <div className='h-screen w-full p-10'>
 
         <Header />
+        <CreateTask />
+        <AllTask />
 
 
-        <div>
-            <div>
-                <form >
-                    <div>
-                        <h3>Task Title</h3>
-                        <input type="text" placeholder='Enter your Task' />
-
-
-                    </div>
-                    <div>
-                        <h3>Date</h3>
-                        <input type="date" />
-                    </div>
-                </form>
-            </div>
-        </div>
     </div>
   )
 }
